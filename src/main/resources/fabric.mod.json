@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dglab_tactile",
+  "version": "${version}",
+  "name": "Dg-Lab Tactile",
+  "description": "A Minecraft 1.21.x test mod: use items to trigger DG-LAB (Coyote) strength & waveform feedback, based on the official V4 socket protocol.",
+  "authors": ["DG-LAB Dev"],
+  "contact": {},
+  "license": "LGPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.dglab.tactile.DglabTactileMod"
+    ],
+    "client": [
+      "dev.dglab.tactile.client.DglabTactileClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

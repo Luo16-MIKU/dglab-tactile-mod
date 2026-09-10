@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# 运行目录
+run/
+logs/
+
+# 本地工具（本机 gh 独立版等，勿上传）
+.tools/
+
+# 系统
+.DS_Store
+Thumbs.db
